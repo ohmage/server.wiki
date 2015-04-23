@@ -169,7 +169,7 @@ See the [error page](https://github.com/cens/ohmageServer/wiki/Error-Codes) for 
 # <a name="classSearch">Class Search</a>
 
 ## What does it do?
-This API is designed for administrators to allow them to read all of the information about any class. If none of the optional parameters that limit the results are given, then all information about all classes will be returned. Great power, great responsibility. **Deprecated.**
+This API is designed for administrators to allow them to read all of the information about any class. If none of the optional parameters that limit the results are given, then all information about all classes will be returned. Great power, great responsibility.
 
 ## URI
     class/search
