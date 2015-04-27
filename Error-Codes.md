@@ -210,3 +210,6 @@ Error codes are composed of a four digit code where the first two digits indicat
 * 1801 - Invalid duration
 * 1802 - Insufficient permissions
 * 1803 - Invalid content
+
+## Media - 19xx
+* 1900 - Invalid ID
