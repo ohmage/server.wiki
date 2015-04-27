@@ -19,7 +19,7 @@ All of the media objects (i.e. image, audio, video, document) have the same acce
 </tr>
 
 <tr>
-<td>Read Their Own Private or Shared Media</td>
+<td>Read Their Own Private or Shared Media Objects</td>
 <td>anytime</td>
 <td>N/A</td>
 <td>N/A</td>
@@ -27,7 +27,7 @@ All of the media objects (i.e. image, audio, video, document) have the same acce
 </tr>
 
 <tr>
-<td>Read Someone Else's Shared Media</td>
+<td>Read Someone Else's Shared Media Objects</td>
 <td>never</td>
 <td>anytime</td>
 <td>if the campaign is shared</td>
@@ -35,7 +35,7 @@ All of the media objects (i.e. image, audio, video, document) have the same acce
 </tr>
 
 <tr>
-<td>Read Someone Else's Private Media</td>
+<td>Read Someone Else's Private Media Objects</td>
 <td>never</td>
 <td>never</td>
 <td>never</td>
