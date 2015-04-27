@@ -6,7 +6,7 @@
 
 # <a name="accessRules">Access Rules</a>
 
-All of the images have the same access rules, but the data returned will vary from API to API.
+All of the media objects (i.e. image, audio, video, document) have the same access rules, but the data returned will vary from API to API.
 
 <table>
 <tr>
@@ -18,7 +18,7 @@ All of the images have the same access rules, but the data returned will vary fr
 </tr>
 
 <tr>
-<td>Read Their Own Private or Shared Images</td>
+<td>Read Their Own Private or Shared Media</td>
 <td>anytime</td>
 <td>N/A</td>
 <td>N/A</td>
@@ -26,7 +26,7 @@ All of the images have the same access rules, but the data returned will vary fr
 </tr>
 
 <tr>
-<td>Read Someone Else's Shared Images</td>
+<td>Read Someone Else's Shared Media</td>
 <td>never</td>
 <td>anytime</td>
 <td>if the campaign is shared</td>
@@ -34,7 +34,7 @@ All of the images have the same access rules, but the data returned will vary fr
 </tr>
 
 <tr>
-<td>Read Someone Else's Private Images</td>
+<td>Read Someone Else's Private Media</td>
 <td>never</td>
 <td>never</td>
 <td>never</td>
@@ -42,6 +42,7 @@ All of the images have the same access rules, but the data returned will vary fr
 </tr>
 
 </table>
+
 
 # <a name="imageRead">Image Read</a>
 
