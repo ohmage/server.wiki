@@ -16,6 +16,11 @@
 </tr>
 
 <tr>
+<td><a href="https://github.com/ohmage/server/wiki/Audio-Manipulation">Audio Manipulation</a></td>
+<td>Read operations on all audio files. Deprecated, instead use <a href="https://github.com/ohmage/server/wiki/Media-Manipulation">Media Manipulation</a></td>
+</tr>
+
+<tr>
 <td><a href="https://github.com/ohmage/server/wiki/Audit-APIs">Audit APIs</a></td>
 <td>ohmage audits every request made of the system.</td>
 </tr>
@@ -43,7 +48,12 @@
 
 <tr>
 <td><a href="https://github.com/ohmage/server/wiki/Image-Manipulation">Image Manipulation</a></td>
-<td>CRUD operations on images. Images are allowed as responses in surveys.</td>
+<td>Read operations on images. Images are allowed as responses in surveys. (Prefer Media Manipulation below if you do not need batch read or image size specifications.)</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/ohmage/server/wiki/Media-Manipulation">Media Manipulation</a></td>
+<td>Read operations on all media files. Applies to images, documents, audio and video supplied in survey responses.</td>
 </tr>
 
 <tr>
@@ -79,6 +89,11 @@
 <tr>
 <td><a href="https://github.com/ohmage/server/wiki/User-Manipulation">User Manipulation</a></td>
 <td>CRUD operations on users; stats; class and campaign associations.</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/ohmage/server/wiki/Video-Manipulation">Video Manipulation</a></td>
+<td>Read operations on all video files. Deprecated, instead use <a href="https://github.com/ohmage/server/wiki/Media-Manipulation">Media Manipulation</a></td>
 </tr>
 
 <tr>
