@@ -1,7 +1,6 @@
 <a name="top" />
 
 * <a href="#accessRules">Access Rules</a>
-* <a href="#mediaRead">Media Read</a>
 * <a href="#imageRead">Image Read</a>
 * <a href="#imageBatchRead">Image Batch Read</a>
 
@@ -43,56 +42,6 @@ All of the media objects (i.e. image, audio, video, document) have the same acce
 </tr>
 
 </table>
-
-# <a name="mediaRead">Media Read</a>
-
-## What does it do?
-Allows users to read media data (i.e. image, audio, video, and document objects that are part of the survey response). This can be made with a HTTP GET or POST call.
-
-## URI
-    media/read
-
-## Input Parameters
-
-### Supports Token-Based Authentication ...
-
-* (r) auth_token = A valid authentication token from user/auth_token. May also be set using the Set-Cookie header.
-
-### ... or User-Password Authentication
-
-* (r) user = A username of the user attempting to login
-* (r) password = A hashed password for the above user. 
-
-### Additional Parameters
-
-* (r) client = A short description of the software client performing the upload.
-* (r) id = The uuid of the media being requested.
-
-## Example POST
-    POST /app/media/read HTTP/1.1
-     Host: dev.ohmage.org
-     Mozilla/5.0 (Macintosh; Intel Mac OS X 10_6_8) AppleWebKit/535.7 (KHTML, like Gecko) Chrome/16.0.912.77 Safari/535.7
-     Content-Length: byte-length-of-content
-     Content-Type: application/x-www-form-urlencoded
-  
-      auth_token=0ec4dac0-5293-11e1-a8e1-c82a142568c4
-      &client=curl
-      &id=1c99b4cc-5293-11e1-a501-c82a142568c4
-
-## cURL Example
-    curl -v "http://localhost:8080/app/image/read?client=curl&id=bea5a419-8a23-4f8a-a501-07b5dc863a69&auth_token=22283b32-f2af-442b-808e-17a830cca00c" > kitty.jpg
-
-## Output Format
-
-### Success 
-
-The requested media file is returned in the HTTP stream.
-
-### Failure
-
-See the [error page](https://github.com/cens/ohmageServer/wiki/Error-Codes) for a description of error codes and their associated descriptions.
-
-<a href="#top">↑ Back to Top</a> 
 
 # <a name="imageRead">Image Read</a>
 
