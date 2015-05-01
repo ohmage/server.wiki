@@ -17,7 +17,7 @@
 
 <tr>
 <td><a href="https://github.com/ohmage/server/wiki/Audio-Manipulation">Audio Manipulation</a></td>
-<td>Read operations on all audio files. Deprecated, instead use <a href="https://github.com/ohmage/server/wiki/Media-Manipulation">Media Manipulation</a></td>
+<td>Read operations on all audio files. **Deprecated**, instead use <a href="https://github.com/ohmage/server/wiki/Media-Manipulation">Media Manipulation</a></td>
 </tr>
 
 <tr>
@@ -93,7 +93,7 @@
 
 <tr>
 <td><a href="https://github.com/ohmage/server/wiki/Video-Manipulation">Video Manipulation</a></td>
-<td>Read operations on all video files. Deprecated, instead use <a href="https://github.com/ohmage/server/wiki/Media-Manipulation">Media Manipulation</a></td>
+<td>Read operations on all video files. **Deprecated**, instead use <a href="https://github.com/ohmage/server/wiki/Media-Manipulation">Media Manipulation</a></td>
 </tr>
 
 <tr>
