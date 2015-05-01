@@ -87,7 +87,7 @@ Allows users to read video data that are part of the survey response. This can b
 
 ### Success 
 
-The requested audio file is returned in the HTTP stream.
+The requested video file is returned in the HTTP stream.
 
 ### Failure
 
