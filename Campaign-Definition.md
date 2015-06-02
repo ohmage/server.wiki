@@ -383,7 +383,7 @@ A survey item can be any of the following.
         </tr>
         <tr>
           <td>maxDimension</td>
-          <td>The maximum resolution of a single side of the image response. (The android client defaults to 800px if this is not defined)</td>
+          <td>The maximum resolution of a single side of the image response. (The android client defaults to 800px if this is not defined). Setting this to `0` should result in clients not restricting size at all.</td>
         </tr></table></td>
     <td>Not allowed.</td>
   </tr>
