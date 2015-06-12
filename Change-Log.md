@@ -11,15 +11,14 @@
 
 -
 # <a name="2.17">2.17</a>
-* new prompt type
-    * "file" prompt type is added. It can be used to include file with the following mime-type: image, audio, video, application, and text. 
+* Prompts
+    * A new "file" prompt type is added. It can be used to include file with the following mime-type: image, audio, video, application, and text. 
+    * Support maxFileSize property for image, audio, video and file prompt types. If specified, the server will disallow any attachment that is larger than the specified value. 
 * media/read
     * added media/read that can be used to retrieve any file attachments to the survey response. 
-* document 
-    * Improved the document/read performance. The new implementation reduces the number of database calls.
+* document/read
+    * Improved the api performance. The new implementation reduces the number of database calls.
     * Added start_date and end_date support to the document/read api
-  
-
 
 
 # <a name="2.16">2.16</a>
