@@ -1,5 +1,5 @@
 <a name="top" />
-
+* <a href="#2.17">2.16</a>
 * <a href="#2.16">2.16</a>
 * <a href="#2.15">2.15</a>
 * <a href="#2.14">2.14</a>
@@ -10,6 +10,17 @@
 * <a href="#2.9">2.9</a>
 
 -
+# <a name="2.17">2.17</a>
+* new prompt type
+    * "file" prompt type is added. It can be used to include file with the following mime-type: image, audio, video, application, and text. 
+* media/read
+    * added media/read that can be used to retrieve any file attachments to the survey response. 
+* document 
+    * Improved the document/read performance. The new implementation reduces the number of database calls.
+    * Added start_date and end_date support to the document/read api
+  
+
+
 
 # <a name="2.16">2.16</a>
 * Configuration file
