@@ -15,7 +15,7 @@
     * A new "file" prompt type is added. It can be used to include file with the following mime-type: image, audio, video, application, and text. 
     * Support maxFileSize property for image, audio, video and file prompt types. If specified, the server will disallow any attachment that is larger than the specified value. 
 * media/read
-    * added media/read that can be used to retrieve any file attachments to the survey response. 
+    * added media/read api that can be used to retrieve any file attachments to the survey response. Both GET and POST are supported. 
 * document/read
     * Improved the api performance. The new implementation reduces the number of database calls.
     * Added start_date and end_date support to the document/read api
