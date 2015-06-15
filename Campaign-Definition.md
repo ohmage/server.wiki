@@ -309,7 +309,7 @@ A survey item can be any of the following.
         <tr>
           <td>maxFileSize</td>
           <td>Maximum file size allowed.</td>
-        </tr></table>
+        </tr>
      </table>
         Note: The maximum file size allowed is 300MB. If the audio clip exceeds the size limit, the prompt will fail and the app will ask the user to retake the audio. The failed audio clips will be saved in a local storage. Please note that uploading a large audio file may be slow and unreliable due to network outages or bad signal. Users may change their uploading configuration to use wifi only.   
     </td>
@@ -328,7 +328,8 @@ A survey item can be any of the following.
         <tr>
           <td>maxFileSize</td>
           <td>Maximum file size allowed.</td>
-        </tr></table>
+        </tr>
+      </table>
     </td>
     <td>Not allowed.</td>
   </tr>
@@ -410,7 +411,7 @@ A survey item can be any of the following.
         <tr>
           <td>maxFileSize</td>
           <td>Maximum file size allowed.</td>
-        </tr></table>
+        </tr>
       </table></td>
     <td>Not allowed.</td>
   </tr>
@@ -537,7 +538,7 @@ A survey item can be any of the following.
         <tr>
           <td>maxFileSize</td>
           <td>Maximum file size allowed.</td>
-        </tr></table>
+        </tr>
       </table>
         Note: If the video clip exceeds the size or time limit, the prompt will fail and the app will ask the user to retake the video. The failed video clips will be saved in a local storage. Please note that uploading a large video file may be slow and unreliable due to network outages or bad signal. Users may change their uploading configuration to use wifi only.   
     </td>
