@@ -303,10 +303,32 @@ A survey item can be any of the following.
           <th>label</th>
         </tr>
         <tr>
-          <td>max_milliseconds</td>
+          <td>maxMilliseconds</td>
           <td>Maximum number of milliseconds allowed for the video clip.</td>
+        </tr>
+        <tr>
+          <td>maxFileSize</td>
+          <td>Maximum file size allowed.</td>
         </tr></table>
+     </table>
         Note: The maximum file size allowed is 300MB. If the audio clip exceeds the size limit, the prompt will fail and the app will ask the user to retake the audio. The failed audio clips will be saved in a local storage. Please note that uploading a large audio file may be slow and unreliable due to network outages or bad signal. Users may change their uploading configuration to use wifi only.   
+    </td>
+    <td>Not allowed.</td>
+  </tr>
+  <tr>
+    <td>File (2.17+)</td>
+    <td>A file attachment that is associated with survey response.</td>
+    <td>A UUID that represents a distinct file attachment. The file can be retrieve from the /app/media/read URI.</td>
+    <td>
+     <table>
+        <tr>
+          <th>key</th>
+          <th>label</th>
+        </tr>
+        <tr>
+          <td>maxFileSize</td>
+          <td>Maximum file size allowed.</td>
+        </tr></table>
     </td>
     <td>Not allowed.</td>
   </tr>
@@ -384,7 +406,12 @@ A survey item can be any of the following.
         <tr>
           <td>maxDimension</td>
           <td>The maximum resolution of a single side of the image response. (The android client defaults to 800px if this is not defined). Setting this to `0` should result in clients not restricting size at all.</td>
-        </tr></table></td>
+        </tr>
+        <tr>
+          <td>maxFileSize</td>
+          <td>Maximum file size allowed.</td>
+        </tr></table>
+      </table></td>
     <td>Not allowed.</td>
   </tr>
   <tr>
@@ -504,10 +531,15 @@ A survey item can be any of the following.
           <th>label</th>
         </tr>
         <tr>
-          <td>max_seconds</td>
+          <td>maxSeconds</td>
           <td>Maximum length of the video clip. Android client defaults to: 180 seconds</td>
+        </tr>
+        <tr>
+          <td>maxFileSize</td>
+          <td>Maximum file size allowed.</td>
         </tr></table>
-        Note: The maximum file size allowed is 300MB. If the video clip exceeds the size limit, the prompt will fail and the app will ask the user to retake the video. The failed video clips will be saved in a local storage. Please note that uploading a large video file may be slow and unreliable due to network outages or bad signal. Users may change their uploading configuration to use wifi only.   
+      </table>
+        Note: If the video clip exceeds the size or time limit, the prompt will fail and the app will ask the user to retake the video. The failed video clips will be saved in a local storage. Please note that uploading a large video file may be slow and unreliable due to network outages or bad signal. Users may change their uploading configuration to use wifi only.   
     </td>
     <td>Not allowed.</td>
   </tr>
