@@ -84,8 +84,8 @@ Anyone may read the information about the documents that are directly linked to 
 * (o) class_urn_list = A comma-separated list of class identifiers to which the requesting user belongs. The documents associated with these classes will be returned.
 * (o) document_name_search = A whitespace-separated search string that respects double quotes but not single or escaped quotes. It will limit the results to only those whose name contains any of the given tokens.
 * (o) document_description_search = A whitespace-separated search string that respects double quotes but not single or escaped quotes. It will limit the results to only those that have a description and whose description contains any of the given tokens.
-* (o) start_date (YYYY-MM-DD HH:MM:SS) = The returned documents (last modified date) should be no earlier than the start_date. 
-* (o) end_date (YYYY-MM-DD HH:MM:SS) = The returned documents (last modified date) should be no later than the end_date.  
+* (o) start_date = The returned documents (last modified date) should be no earlier than the start_date. The expected date format is either YYYY-MM-DD or YYYY-MM-DD HH:MM:SS.
+* (o) end_date = The returned documents (last modified date) should be no later than the end_date.  
 
 Note: 'personal_documents' is no longer required. This a change that supports backwards compatibility while allowing for new functionality. Now, supplying 'personal_documents' and/or 'campaign_urn_list' and/or 'class_urn_list' will limit the list of documents to only those that match the criteria, but supplying none of those parameters will initialize the list with all documents visible to the requesting user.
 
