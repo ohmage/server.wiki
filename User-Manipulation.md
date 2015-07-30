@@ -3,6 +3,7 @@
 * <a href="#userCreate">User Create</a>
 * <a href="#userSetup">User Setup</a>
 * <a href="#userRead">User Read</a>
+* <a href="#userSearch">User Search</a>
 * <a href="#userInfoRead">User Info Read</a>
 * <a href="#userStatsRead">User Stats Read</a>
 * <a href="#userUpdate">User Update</a>
@@ -167,6 +168,84 @@ The search string is tokenized based on whitespace and respects double-quoted st
 
 ## cURL Example
     curl -v -d "auth_token=d80685d4-db0e-45d8-82b3-ce93f8f37369&campaign_urn_list=urn:campaign:ucla:sleep&client=curl" http://dev.andwellness.org/app/user/read
+
+## Output Format
+
+### Success
+    {
+        "result" : "success",
+        "metadata" : {
+            "total_num_results" : <Total number of users that matched the criteria as opposed to those returned from paging.>
+        }
+        "data" : {
+            "<First user name>" : {
+                "first_name" : "<User's first name>",
+                "last_name" : "<User's last name>",
+                "organization" : "<The organization to which the user belongs>",
+                "personal_id" : "<The personal ID number for the user>",
+                "email_address" : "<The email address of the user or an empty string if one doesn't exist>"
+                "permissions" : {
+                    "admin" : <true | false, as literals not strings>,
+                    "enabled" : <true | false, as literals not strings>,
+                    "new_account" : <true | false, as literals not strings>,
+                    "can_create_campaigns" : <true | false, as literals not strings>,
+                    "can_create_classes" : <true | false, as literals not strings>,
+                    "can_setup_users" : <true | false, as literals not strings>
+            },
+            "<Second user name>" : {
+                ...
+            },
+            ...
+        }
+    }
+
+### Failure
+
+See the [error page](https://github.com/cens/ohmageServer/wiki/Error-Codes) for a description of error codes and their associated descriptions.
+
+<a href="#top">↑ Back to Top</a>
+
+# <a name="userSearch">User Search</a>
+
+## What does it do?
+Returns a list of users belonging to the query criteria described by the input parameters.
+
+## URI
+    user/search
+
+## Access Rules
+The requester must be a supervisor in all campaigns present in the campaign_urn_list and privileged in the class_urn_list.
+
+## Input Parameters
+* (r) auth_token = Authentication token. May also be set using the Set-Cookie header.
+* (r) client = A string representing the client.
+* (o) username = A partial username to use for the search string 
+* (o) email_address = A partial email address to use for the search string
+* (o) admin = Limits the results to only those users whose 'admin' value is equal to this one.
+* (o) enabled = Limits the results to only those users whose 'enabled' value is equal to this one.
+* (o) new_account = Limits the results to only those users whose 'new account' value is equal to this one.
+* (o) campaign_creation_privilege = Limits the results to only those users whose 'campaign creation privilege' value is equal to this one.
+* (o) first_name = A partial first name to be used in the search.
+* (o) last_name = A partial last name to be used in the search. 
+* (o) organization = A partial organization name to be used in the search. 
+* (o) personal_id = A partial personal id to be used in the search. 
+* (o) num_to_skip = The number of user's to skip.
+* (o) num_to_return = The number of user's information to return.
+
+The search string is tokenized based on whitespace and respects double-quoted strings but does not respect single quoted strings or escaped quotes. For example, 'This 'is' "the search" string' would be broken into the following tokens, "this" (note: case-insensitive), "'is'" (note: it doesn't respect or remove single quotes), "the search", and "string".
+
+## Example POST
+    POST /app/user/read HTTP/1.1
+     Host: dev.ohmage.org
+     Mozilla/5.0 (Macintosh; Intel Mac OS X 10_6_8) AppleWebKit/535.7 (KHTML, like Gecko) Chrome/16.0.912.77 Safari/535.7
+     Content-Length: byte-length-of-content
+     Content-Type: application/x-www-form-urlencoded
+   
+     auth_token=abcfcd36-ab25-4494-8434-7798cb1d718e
+     &client=ohmage-gwt
+
+## cURL Example
+    curl -v -d "auth_token=d80685d4-db0e-45d8-82b3-ce93f8f37369&client=curl" http://dev.andwellness.org/app/user/read
 
 ## Output Format
 
