@@ -19,7 +19,13 @@
 * document/read
     * Improved the api performance. The new implementation reduces the number of database calls.
     * Added start_date and end_date support to the document/read api
-
+* user/search
+    * Improved the api performance. The new implementation reduces the number of database calls.
+* campaign/read
+    * Added a list of class to the short version.
+* DB changes
+    * Added creation_timestamp to user
+    * Add last_updated_timestamps to user_class, user_campaign_role, etc.
 
 # <a name="2.16">2.16</a>
 * Configuration file
