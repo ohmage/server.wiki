@@ -11,6 +11,8 @@
 
 -
 # <a name="2.17">2.17</a>
+* Request
+    * Set default maximum file size to 1GB.
 * Prompts
     * A new "file" prompt type is added. It can be used to include file with the following mime-type: image, audio, video, application, and text. 
     * Support maxFileSize property for image, audio, video and file prompt types. If specified, the server will disallow any attachment that is larger than the specified value. 
