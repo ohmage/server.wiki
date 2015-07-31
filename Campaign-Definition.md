@@ -316,7 +316,7 @@ A survey item can be any of the following.
     <td>Not allowed.</td>
   </tr>
   <tr>
-    <td>File (2.17+)</td>
+    <td>file (2.17+)</td>
     <td>A file attachment that is associated with survey response.</td>
     <td>A UUID that represents a distinct file attachment. The file can be retrieve from the /app/media/read URI.</td>
     <td>
