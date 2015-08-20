@@ -65,6 +65,7 @@ Allows users to read media data (i.e. image, audio, video, and document objects 
 
 * (r) client = A short description of the software client performing the upload.
 * (r) id = The uuid of the media being requested.
+* (o) size = Used for retrieving different versions of images. Valid values are: <tt>original</tt>, <tt> small</tt>, and <tt>icon</tt>. If this parameter is provided, the system assumes that the media type is the image. Supplying this parameter for other media types will result in a media not found error. 
 
 ## Example POST
     POST /app/media/read HTTP/1.1
@@ -76,9 +77,10 @@ Allows users to read media data (i.e. image, audio, video, and document objects 
       auth_token=0ec4dac0-5293-11e1-a8e1-c82a142568c4
       &client=curl
       &id=1c99b4cc-5293-11e1-a501-c82a142568c4
+      &size=icon
 
 ## cURL Example
-    curl -v "http://localhost:8080/app/media/read?client=curl&id=bea5a419-8a23-4f8a-a501-07b5dc863a69&auth_token=22283b32-f2af-442b-808e-17a830cca00c" > kitty.jpg
+    curl -v "http://localhost:8080/app/media/read?client=curl&id=bea5a419-8a23-4f8a-a501-07b5dc863a69&auth_token=22283b32-f2af-442b-808e-17a830cca00c&size=icon" > kitty.jpg
 
 ## Output Format
 
