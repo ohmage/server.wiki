@@ -125,6 +125,7 @@ Any user that has been associated with a campaign can read a campaign. A user be
                 "creation_timestamp":"2010-04-20 20:08:21",
                 "user_roles" : ["author", "participant", "analyst"],
                 "description" : "Awesome campaign!"
+                "classes":["urn:class:CS101", "urn:class:CS202",...]
             },
             "urn:campaign2": {
                 "name":"campaign2",
@@ -133,6 +134,7 @@ Any user that has been associated with a campaign can read a campaign. A user be
                 "creation_timestamp":"2010-03-20 20:08:21",
                 "user_roles" : ["author"],
                 "description" : "Lame campaign o.O"
+                "classes":["urn:class:CS101", "urn:class:CS202",...]
             }
         }
     }
