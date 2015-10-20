@@ -348,6 +348,7 @@ Only admins may delete classes.
 * (r) auth_token = The authentication token.
 * (r) client = A string representing the client.
 * (r) class_urn = The URN of the class to remove.
+* (o) no_orphan_campaigns = a (true/false) flag to indicate whether the server should verify whether the class deletion will result in orphan campaigns. If set to true, the server returns failure if it leads to orphan campaigns. The default value is false. 
 
 ## Example POST
     POST /app/class/delete HTTP/1.1
