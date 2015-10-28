@@ -23,7 +23,7 @@ Any existing user may create the request.
 * (r) email_address = The requester's email address for receiving email notifications.
 * (r) content = A JSON object that contains the description of how the user plans to use this privilege. The system expects a "content" element which is a JSON array. 
 ### An example:
-'''
+```
      {
         "content" : [
           "Project Name":"Computer Science P1", 
@@ -32,7 +32,7 @@ Any existing user may create the request.
           "Deployment":"I plan to use this between Aug 2015 - Dect 2015."
         ]
     }
-'''
+```
 
 ## Example POST
     POST /app/user_setup_request/create HTTP/1.1
