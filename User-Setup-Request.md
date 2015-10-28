@@ -47,8 +47,6 @@ Any existing user may create the request.
       &content='{"content":["Project Name":"Computer Science P1", "Objectives":"To use the tools to teach concepts in my computer science class. Students will be creating their own data collection campaigns, collect data, and analyze their own data.", "Number of participants":"Around 30-40 students", "Deployment":"I plan to use this between Aug 2015 - Dect 2015."]}
 
 
-
-
 ## cURL Example
     curl -v -F 'auth_token=6b732614-a81f-426d-aef5-cb65495635cf' -F 'client=curl' -F 'uuid=925fa340-5e72-0133-4dcb-28d244c2ca8e' -F 'email_address=notifyEmail@gmail.com' -F 'content={"content":["Project Name":"Computer Science P1", "Objectives":"To use the tools to teach concepts in my computer science class. Students will be creating their own data collection campaigns, collect data, and analyze their own data.", "Number of participants":"Around 30-40 students", "Deployment":"I plan to use this between Aug 2015 - Dect 2015."]}' https://localhost:8080/app/user_setup_request/create
 
@@ -79,7 +77,7 @@ Admins can read all user setup request information in the system. The request ow
 ## Input Parameters
 * (r) auth_token = The authentication token. May also be set using the Set-Cookie header.
 * (r) client = A string representing the client.
-* (r) request_uuid_list = A comma-separated list of class URNs.
+* (r) request_uuid_list = A comma-separated list of user setup request UUIDs.
 * (o) user_list = A comma-separated list of users to search for the requests.
 * (o) email_address_search = A set of search tokens to be used for searching the email addresses. 
 * (o) content_search = A set of search tokens to be used for searching the request content. 
@@ -96,11 +94,10 @@ Admins can read all user setup request information in the system. The request ow
      Content-Type: application/x-www-form-urlencoded
      
       auth_token=abcfcd36-ab25-4494-8434-7798cb1d718e
-      &class_urn=urn:class:los_angeles
-      &client=ohmage-MWoC
+      &client=ohmage-client
 
 ## cURL Example
-    curl -v -d "auth_token=6b732614-a81f-426d-aef5-cb65495635cf&class_urn=urn:class:ptsd_group_1&client=curl" https://localhost:8080/app/class/read
+    curl -v -d "auth_token=6b732614-a81f-426d-aef5-cb65495635cf&client=curl" https://localhost:8080/app/user_setup_request/read
 
 ## Output Format
 
@@ -108,28 +105,17 @@ Admins can read all user setup request information in the system. The request ow
     {
         "result":"success",
         "data": {
-            "urn:class:user:is:privileged" : {
-            "name" : "AndWellness",
-            "description" : "Ohmage, formerly known as AndWellness and intermittently known as Mobilize and incorrectly pronounced as homage.",
-            "role" : "privileged",
-            "users" : {
-                "joe.shmoe" : "privileged",
-                "other.guy" : "restricted",
-                 "some.one" : "restricted",
-                 ...
-             }
-         },
-         "urn:class:user:is:restricted" : {
-             "name" : "Other",
-             "description" : "",
-             "role" : "restricted",
-             "users" : {
-                 "this.guy" : "",
-                 "joe.shmoe" : "",
-                 ...
-             }
-         }
-     }
+          "925fa340-5e72-0133-4dcb-28d244c2ca8e: { 
+             "creation_time":"2015-10-26T18:11:54.000-07:00",
+             "user":"ohmage.admin",
+             "uuid":"925fa340-5e72-0133-4dcb-28d244c2ca8e",
+             "status":"rejected"
+             "email_address":"hongsudt@gmail2.com",
+             "request_content":"{\"content\":[{\"project\":\"Test Project2\"},{\"objective\":\"Test Objective\"}]
+        }"
+      }
+   }
+
 
 ### Failure
 
