@@ -79,8 +79,8 @@ Admins can read all user setup request information in the system. The request ow
 * (r) client = A string representing the client.
 * (r) request_uuid_list = A comma-separated list of user setup request UUIDs.
 * (o) user_list = A comma-separated list of users to search for the requests.
-* (o) email_address_search = A set of search tokens to be used for searching the email addresses. 
-* (o) content_search = A set of search tokens to be used for searching the request content. 
+* (o) email_address_search = A partial email address limiting the results to only those requests whose email address contains this value. Multiple searching strings are separated by space (e.g. "email1 email2")
+* (o) content_search = A partial content limiting the results to only those requests whose content contains this value. Multiple searching strings are separated by space (e.g. "Project1 Project2")
 * (o) status = User setup request with a specific status (i.e. PENDING/APPROVED/REJECTED).
 * (o) start_date = The start date of the searching period
 * (o) end_date = The end date of the searching period
@@ -111,12 +111,99 @@ Admins can read all user setup request information in the system. The request ow
              "uuid":"925fa340-5e72-0133-4dcb-28d244c2ca8e",
              "status":"rejected"
              "email_address":"hongsudt@gmail2.com",
-             "request_content":"{\"content\":[{\"project\":\"Test Project2\"},{\"objective\":\"Test Objective\"}]
-        }"
+             "content":"{\"content\":[{\"project\":\"Test Project2\"},{\"objective\":\"Test Objective\"}]}"
       }
    }
 
+### Failure
 
+See the [error page](https://github.com/cens/ohmageServer/wiki/Error-Codes) for a description of error codes and their associated descriptions.
+
+<a href="#top">↑ Back to Top</a>
+
+# <a name="requestUpdate">User Setup Request Update</a>
+
+## What does it do?
+Allows user setup requests to be modified. The request email address, content, and status can be modified.
+
+## URI
+    user_setup_request/update
+
+## Access Rules
+Admins may perform any update operation on a class. The request owner can change the email address, request content, but not the request status. 
+
+## Input Parameters
+* (r) auth_token = The authentication token.
+* (r) client = A string representing the client.
+* (r) uuid = UUID of the user setup request being modified.
+* (o) email_address = A new email address associated with the request.
+* (o) content = A new request description JSON. The content format is the same as the user_setup_request/create.   
+* (o) status = The status associated with the request. Only "pending", "approved", and "rejected" can be used. 
+
+## Example POST
+    POST /app/user_setup_request/update HTTP/1.1
+     Host: dev.ohmage.org
+     Mozilla/5.0 (Macintosh; Intel Mac OS X 10_6_8) AppleWebKit/535.7 (KHTML, like Gecko) Chrome/16.0.912.77 Safari/535.7
+     Content-Length: byte-length-of-content
+     Content-Type: application/x-www-form-urlencoded
+     
+      auth_token=abcfcd36-ab25-4494-8434-7798cb1d718e
+      &client=ohmage-MWoC
+      &uuid=925fa340-5e72-0133-4dcb-28d244c2ca8e
+      &status=approved
+
+## cURL Example
+    curl -v -d "auth_token=6b732614-a81f-426d-aef5-cb65495635cf&client=curl&uuid=925fa340-5e72-0133-4dcb-28d244c2ca8e&status=approved" https://localhost:8080/app/user_setup_request/update
+
+## Output Format
+
+### Success
+    {
+        "result" : "success"
+    }     
+      
+### Failure
+
+See the [error page](https://github.com/cens/ohmageServer/wiki/Error-Codes) for a description of error codes and their associated descriptions.
+
+<a href="#top">↑ Back to Top</a>
+# <a name="requestDelete">User Setup Request Delete</a>
+
+## What does it do?
+Removes requests from the system. 
+
+## URI
+    user_setup_request/delete
+
+## Access Rules
+Admins may delete any requests. The request owner can delete their requests. 
+
+## Input Parameters
+* (r) auth_token = The authentication token.
+* (r) client = A string representing the client.
+* (r) request_uuid_list = A comma-separated list of request UUIDs to be deleted. The requester needs to have access to all of them. If one of the UUID is not in the system or if the requester doesn't have access, the request will fail. 
+
+## Example POST
+    POST /app/class/delete HTTP/1.1
+     Host: dev.ohmage.org
+     Mozilla/5.0 (Macintosh; Intel Mac OS X 10_6_8) AppleWebKit/535.7 (KHTML, like Gecko) Chrome/16.0.912.77 Safari/535.7
+     Content-Length: byte-length-of-content
+     Content-Type: application/x-www-form-urlencoded
+     
+      auth_token=abcfcd36-ab25-4494-8434-7798cb1d718e
+      &client=ohmage-MWoC
+      &request_uuid_list=925fa340-5e72-0133-4dcb-28d244c2ca8e
+
+## cURL Example
+    curl -v -d "auth_token=6b732614-a81f-426d-aef5-cb65495635cf&client=curl&request_uuid_list=925fa340-5e72-0133-4dcb-28d244c2ca8e" https://localhost:8080/app/user_setup_request/delete
+
+## Output Format
+
+### Success
+    {
+        "result" : "success"
+    }     
+      
 ### Failure
 
 See the [error page](https://github.com/cens/ohmageServer/wiki/Error-Codes) for a description of error codes and their associated descriptions.
