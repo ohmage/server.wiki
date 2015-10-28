@@ -21,7 +21,17 @@ Any existing user may create the request.
 * (r) client = A string representing the client.
 * (r) uuid = The request UUID to be used as the identifier.
 * (r) email_address = The requester's email address for receiving email notifications.
-* (r) content = A JSON object that contains the description of how the user plans to use this privilege. The system expects a "content" element which is a JSON array.
+* (r) content = A JSON object that contains the description of how the user plans to use this privilege. The system expects a "content" element which is a JSON array. Here is an example:
+
+    {
+        "content" : [
+          "Project Name":"Computer Science P1", 
+          "Objectives":"To use the tools to teach concepts in my computer science class. Students will be creating their own data collection campaigns, collect data, and analyze their own data.", 
+          "Number of participants":"Around 30-40 students", 
+          "Deployment":"I plan to use this between Aug 2015 - Dect 2015."
+        ]
+    }
+
 
 ## Example POST
     POST /app/user_setup_request/create HTTP/1.1
