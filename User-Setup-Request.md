@@ -81,7 +81,7 @@ Admins can read all user setup request information in the system. The request ow
 * (o) user_list = A comma-separated list of users to search for the requests.
 * (o) email_address_search = A partial email address limiting the results to only those requests whose email address contains this value. Multiple searching strings are separated by space (e.g. "email1 email2")
 * (o) content_search = A partial content limiting the results to only those requests whose content contains this value. Multiple searching strings are separated by space (e.g. "Project1 Project2")
-* (o) status = User setup request with a specific status (i.e. PENDING/APPROVED/REJECTED).
+* (o) status = User setup request with a specific status (i.e. pending/approved/rejected).
 * (o) start_date = The start date of the searching period
 * (o) end_date = The end date of the searching period
 
