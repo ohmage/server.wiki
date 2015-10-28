@@ -92,6 +92,11 @@
 </tr>
 
 <tr>
+<td><a href="https://github.com/ohmage/server/wiki/User-Setup-Request">User Setup Request Manipulation</a></td>
+<td>CRUD operations on user setup request (i.e a request to be granted privileges to setup users and groups).</td>
+</tr>
+
+<tr>
 <td><a href="https://github.com/ohmage/server/wiki/Video-Manipulation">Video Manipulation</a></td>
 <td>Read operations on all video files. **Deprecated**, instead use <a href="https://github.com/ohmage/server/wiki/Media-Manipulation">Media Manipulation</a></td>
 </tr>
