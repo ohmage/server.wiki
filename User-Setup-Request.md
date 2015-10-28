@@ -21,8 +21,8 @@ Any existing user may create the request.
 * (r) client = A string representing the client.
 * (r) uuid = The request UUID to be used as the identifier.
 * (r) email_address = The requester's email address for receiving email notifications.
-* (r) content = A JSON object that contains the description of how the user plans to use this privilege. The system expects a "content" element which is a JSON array. Here is an example:
-
+* (r) content = A JSON object that contains the description of how the user plans to use this privilege. The system expects a "content" element which is a JSON array. 
+### An example:
     {
         "content" : [
           "Project Name":"Computer Science P1", 
