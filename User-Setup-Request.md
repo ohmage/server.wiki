@@ -5,7 +5,7 @@
 * <a href="#requestUpdate">User Setup Request Update</a>
 * <a href="#requestDelete">User Setup Request Delete</a>
 
-# <a name="classCreate">Class Create</a>
+# <a name="requestCreate">User Setup Request Create</a>
 
 ## What does it do?
 Creates a user setup request with detail on how the user plan to use the privileges (i.e. project name, project objectives, deployment time frame). The content will be reviewed by the system provider who will determine whether the request should be granted. If granted, the user will have to privilege to create groups (i.e. class) along with users associated with the groups.
@@ -40,7 +40,7 @@ Any existing user may create the request.
 
 
 ## cURL Example
-    curl -v -d "auth_token=6b732614-a81f-426d-aef5-cb65495635cf&class_urn=urn:class:new&class_name=New Class&client=curl" https://localhost:8080/app/class/create
+    curl -v -F 'auth_token=6b732614-a81f-426d-aef5-cb65495635cf' -F 'client=curl' -F 'uuid=925fa340-5e72-0133-4dcb-28d244c2ca8e' -F 'email_address=notifyEmail@gmail.com' -F 'content={"content":["Project Name":"Computer Science P1", "Objectives":"To use the tools to teach concepts in my computer science class. Students will be creating their own data collection campaigns, collect data, and analyze their own data.", "Number of participants":"Around 30-40 students", "Deployment":"I plan to use this between Aug 2015 - Dect 2015."]}' https://localhost:8080/app/user_setup_request/create
 
 ## Output Format
 
