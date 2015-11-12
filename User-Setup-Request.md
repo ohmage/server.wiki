@@ -115,6 +115,7 @@ Admins can read all request information in the system. The request owners can re
              "status":"rejected"
              "email_address":"hongsudt@gmail2.com",
              "content":"{\"content\":[{\"project\":\"Test Project2\"},{\"objective\":\"Test Objective\"}]}"
+        }
       }
    }
 
