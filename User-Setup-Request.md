@@ -26,10 +26,10 @@ Any existing user may create the request.
 ```
      {
         "request" : [
-          "Project Name":"Computer Science P1", 
-          "Objectives":"To use the tools to teach concepts in my computer science class. Students will be creating their own data collection campaigns, collect data, and analyze their own data.", 
-          "Number of participants":"Around 30-40 students", 
-          "Deployment":"I plan to use this between Aug 2015 - Dect 2015."
+          {"Project Name":"Computer Science P1"}, 
+          {"Objectives":"To use the tools to teach concepts in my computer science class. Students will be creating their own data collection campaigns, collect data, and analyze their own data."}, 
+          {"Number of participants":"Around 30-40 students"}, 
+          {"Deployment":"I plan to use this between Aug 2015 - Dect 2015."}
         ]
     }
 ```
@@ -79,7 +79,7 @@ Admins can read all request information in the system. The request owners can re
 ## Input Parameters
 * (r) auth_token = The authentication token. May also be set using the Set-Cookie header.
 * (r) client = A string representing the client.
-* (r) request_uuid_list = A comma-separated list of user setup request UUIDs.
+* (o) request_uuid_list = A comma-separated list of user setup request UUIDs.
 * (o) user_list = A comma-separated list of users to search for the requests.
 * (o) email_address_search = A partial email address limiting the results to only those requests whose email address contains this value. Multiple searching strings are separated by space (e.g. "email1 email2")
 * (o) content_search = A partial content limiting the results to only those requests whose content contains this value. Multiple searching strings are separated by space (e.g. "Project1 Project2")
@@ -108,7 +108,7 @@ Admins can read all request information in the system. The request owners can re
     {
         "result":"success",
         "data": {
-          "925fa340-5e72-0133-4dcb-28d244c2ca8e: { 
+          "925fa340-5e72-0133-4dcb-28d244c2ca8e": { 
              "creation_time":"2015-10-26T18:11:54.000-07:00",
              "user":"ohmage.admin",
              "uuid":"925fa340-5e72-0133-4dcb-28d244c2ca8e",
