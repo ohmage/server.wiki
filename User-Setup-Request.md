@@ -144,6 +144,7 @@ Admins may perform any update operation on a class. The request owner can change
 * (o) content = A new request description JSON. The content format is the same as the user_setup_request/create.   
 * (o) type = The type associated with the request.  
 * (o) status = The status associated with the request. Only "pending", "approved", and "rejected" can be used. 
+* (o) notify_user = A boolean (true/false) to indicate whether the system should send a notification to the user. 
 
 ## Example POST
     POST /app/access_request/update HTTP/1.1
