@@ -27,6 +27,7 @@ Only users with their campaign creation privilege set to true can create campaig
 * (o) description = A description of the campaign.
 * (o) campaign_urn = The URN for this new campaign. This may be a parameter instead of in the XML, but if it is in both places it must match exactly.
 * (o) campaign_name = The name for this new campaign. This may be a parameter instead of in the XML, but if it is in both places it must match exactly.
+* (o) editable = Initial editable state (true/false). Defaults to false for backwards compatibility with the 2.x codebase.
 
 ## Example POST
     POST /app/campaign/create HTTP/1.1
@@ -296,12 +297,14 @@ Updates campaigns.
 * (r) campaign_urn = URN for the campaign being modified.
 * (o) running_state = New running state.
 * (o) privacy_state =  New privacy state.
+* (o) editable = New editable state.
 * (o) class_list_add = A comma-separated list of classes that already exist in the system and that the currently logged in user is a member of. Any classes that are in this list but the campaign is not current associated with will have a new association created and its members will also be associated with the campaign.
 * (o) class_list_remove = A comma-separated list of classes that already exist in the system and that the currently logged in user is a member of. Any classes that are in this list will have their associations removed and the user-campaign relationship removed as well
 * (o) xml = A new XML file that defines the campaign.
 * (o) description = A new description of the campaign.
 * (o) user_role_list_add = A list of users and roles to add to the campaign with the format user1;role1,user2;role1,user1;role2
 * (o) user_role_list_remove = A list of users and roles to remove from the campaign with the format user1;role1,user1;role2,user2;role3
+
 
 ## Example POST
     POST /app/campaign/update HTTP/1.1
