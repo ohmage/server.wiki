@@ -92,28 +92,36 @@ Campaign supervisors may read their own annotations on survey responses.
 #### Success
     {
         "result": "success",
-        "data": {
-            "16c78aa2-0ebb-48cb-8e79-2bc4dd156042": {
+        "data": [
+            {
+                "annotation_id": "16c78aa2-0ebb-48cb-8e79-2bc4dd156042",
                 "timezone": "GMT-08:00",
                 "time": 1329355972,
-                "text": "text"
+                "text": "text",
+                "author": "bob.vance"
             },
-            "18f9f0ff-8bca-4a96-82eb-4b27b79053a2": {
+            {
+                "annotation_id": "18f9f0ff-8bca-4a96-82eb-4b27b79053a2",
                 "timezone": "GMT-08:00",
                 "time": 1329355972,
-                "text": "text"
+                "text": "text",
+                "author": "bob.vance"
             },
-            "0231bc4a-f4f2-42fe-9a34-98acb4df2694": {
+            {
+                "annotation_id": "0231bc4a-f4f2-42fe-9a34-98acb4df2694",
                 "timezone": "GMT-08:00",
                 "time": 1329355972,
-                "text": "text"
+                "text": "text",
+                "author": "bob.vance"
             },
-            "410eb233-c489-470b-8d21-2fde7d62967d": {
+            {
+                "annotation_id": "410eb233-c489-470b-8d21-2fde7d62967d",
                 "timezone": "GMT-08:00",
                 "time": 1329355972,
-                "text": "text"
+                "text": "text",
+                "author": "bob.vance"
             }
-        }
+        ]
     }
 
 #### Failure
@@ -215,28 +223,36 @@ Campaign supervisors may read their own annotations on prompt responses.
 #### Success
     {
         "result": "success",
-        "data": {
-            "16c78aa2-0ebb-48cb-8e79-2bc4dd156042": {
+        "data": [
+            {
+                "annotation_id": "16c78aa2-0ebb-48cb-8e79-2bc4dd156042",
                 "timezone": "GMT-08:00",
                 "time": 1329355972,
-                "text": "text"
+                "text": "text",
+                "author": "bob.vance"
             },
-            "18f9f0ff-8bca-4a96-82eb-4b27b79053a2": {
+            {
+                "annotation_id": "18f9f0ff-8bca-4a96-82eb-4b27b79053a2",
                 "timezone": "GMT-08:00",
                 "time": 1329355972,
-                "text": "text"
+                "text": "text",
+                "author": "bob.vance"
             },
-            "0231bc4a-f4f2-42fe-9a34-98acb4df2694": {
+            {
+                "annotation_id": "0231bc4a-f4f2-42fe-9a34-98acb4df2694",
                 "timezone": "GMT-08:00",
                 "time": 1329355972,
-                "text": "text"
+                "text": "text",
+                "author": "bob.vance"
             },
-            "410eb233-c489-470b-8d21-2fde7d62967d": {
+            {
+                "annotation_id": "410eb233-c489-470b-8d21-2fde7d62967d",
                 "timezone": "GMT-08:00",
                 "time": 1329355972,
-                "text": "text"
+                "text": "text",
+                "author": "bob.vance"
             }
-        }
+        ]
     }
 
 #### Failure
