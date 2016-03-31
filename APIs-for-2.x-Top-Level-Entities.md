@@ -9,6 +9,10 @@
 <td><strong>Short Description</strong></td>
 </tr>
 
+<tr>
+<td><a href="https://github.com/ohmage/server/wiki/User-Setup-Request">Access Request Manipulation</a></td>
+<td>CRUD operations on access request (i.e a request to be granted privileges to setup users and groups).</td>
+</tr>
 
 <tr>
 <td><a href="https://github.com/ohmage/server/wiki/Annotation-Manipulation">Annotation Manipulation</td>
@@ -89,11 +93,6 @@
 <tr>
 <td><a href="https://github.com/ohmage/server/wiki/User-Manipulation">User Manipulation</a></td>
 <td>CRUD operations on users; stats; class and campaign associations.</td>
-</tr>
-
-<tr>
-<td><a href="https://github.com/ohmage/server/wiki/User-Setup-Request">User Setup Request Manipulation</a></td>
-<td>CRUD operations on user setup request (i.e a request to be granted privileges to setup users and groups).</td>
 </tr>
 
 <tr>
