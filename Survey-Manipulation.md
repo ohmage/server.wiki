@@ -31,6 +31,7 @@ Campaign participants may upload surveys if the campaign in question is running.
 * (r) campaign_creation_timestamp = The creation timestamp of the campaign.
 * (r) surveys = A JSON array of data packets (See below for specification.)
 * (o) update = A boolean representing whether or not to use this data to update a survey response if one already matches the given survey uuid. Requires that the campaign_urn for the upload have its editable parameter set to true.
+* (o) private_state = One of ["private", "shared"]. Default per-server value is used if this value is not passed.
 * (r) images = A JSON object whose keys are the image's IDs and their respective values are the BASE64 encoding of the image's contents. 
 <br />**OR**<br />
 * 0...n attachments for the survey based on how many media responses are present in the data payload. Each media must be represented as an attached file where the filename must be the UUID contained the survey data JSON.
