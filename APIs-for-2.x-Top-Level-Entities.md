@@ -10,7 +10,7 @@
 </tr>
 
 <tr>
-<td><a href="https://github.com/ohmage/server/wiki/User-Setup-Request">Access Request Manipulation</a></td>
+<td><a href="https://github.com/ohmage/server/wiki/Access-Request-Manipulation">Access Request Manipulation</a></td>
 <td>CRUD operations on access request (i.e a request to be granted privileges to setup users and groups).</td>
 </tr>
 
